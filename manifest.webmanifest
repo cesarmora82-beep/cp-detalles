@@ -1,0 +1,1 @@
+{"name": "C&P Calculadora de Precios", "short_name": "C&P Precios", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f4f2ef", "theme_color": "#29231c", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
